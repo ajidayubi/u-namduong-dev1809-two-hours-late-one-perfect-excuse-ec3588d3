@@ -10,7 +10,7 @@ ENTRY = (
 
 
 def main() -> None:
-    # Gate: UTF-8 text of 1 to 180 characters; brief: under 25 words.
+    # Gate: 1 to 180 UTF-8 characters; the brief keeps it under 25 words.
     assert 1 <= len(ENTRY) <= 180
     assert len(ENTRY.split()) < 25
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
